@@ -1,0 +1,31 @@
+definisat osnovnu klasu DigitalSchool
+
+privatni atributi: ime, grad, država, kursevi 
+
+konstruktor 
+
+metode za dobijanje i postavljanje (@property)
+
+metode:
+
+show_school_info() - vrati rječnik s informacijama o školi 
+
+organize_hackathon() - definiše metodu rezervisanog mjesta koju će klasa prepisati ((može sadržavati
+raise NotImplementedError)
+
+definisat podklasu DS_Sarajevo
+
+nasljeđuje sve iz klase DigitalSchool i proširuje je dodatnim funkcionalnostima
+
+konstruktor -treba da poziva konstruktor nadklase (super().__init__) i da inicijalizuje dodatni privatni
+atribut __student_number 
+
+dvije metode:
+
+SCF() - metoda koja ispisuje specifičnu poruku vezanu za Spring Code Fest organizovan u DS
+Sarajevo
+
+organize_hackathon - prepisuje metodu iz nadklase i daje konkretan opis kako se hackathon
+organizuje u ovoj školi
+
+primjer upotrebe - kreiranje instance klase i pozivanje metoda
